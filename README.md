@@ -28,7 +28,8 @@ Inside the Arch Install ISO:
 
 1.  Download the script:
     ```sh
-    curl -O https://github.com/yourusername/yourrepo/raw/main/simple-arch.sh
+    curl -o https://raw.githubusercontent.com/Primoduck/simple-arch/main/simple-arch.sh
+
     ```
 
 2.  Make the script executable:
